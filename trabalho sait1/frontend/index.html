@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>controle de ferramentas</title>
+
+    <link rel="stylesheet" href="ferramenta.css">
+</head>
+<body>
+    <header>
+        <h2>controle de ferramentas</h2>
+        <P>gerenciamento de ferramentas</P>
+    </header>
+    <main>
+    <section class="começo">
+        <div class="informacao">
+            <h3>Usuário(a)</h3>
+            <p>Usuário do sistema</p>
+            <button onclick="listarUsuarios()">
+                ver usuários
+            </button>
+        </div>
+         <div class="informacao">
+            <h3>Ferramentas</h3>
+            <p>ferrmanetas</p>
+            <button onclick="listarferramentas()">
+                ver ferramnetas
+            </button>
+        </div>
+
+         <div class="informacao">
+            <h3>controle de emprestimos</h3>
+            <p>comtrole de ferramnetas emprestadas</p>
+            <button onclick="listaremprestimos()">
+                ver emprestimos
+            </button>
+        </div>
+    </section>
+
+
+        <section id="resultado">
+
+            <h2>Informações</h2>
+
+            <p>
+                Selecione uma opção acima.
+            </p>
+
+        </section>
+    </main>
+
+    <script src="ferramenta.js">ferramenta.js</script>
+
+    
+</body>
+</html>
